@@ -1,40 +1,36 @@
-About the Project
------------------
-FUTUREX is a simple AI-powered chatbot built using Python, LangChain, and Groq API.
+🎁 AI Custom Gifting Assistant
 
-It helps users explore what might happen when they make different decisions. It provides possible positive and negative outcomes to help users think before making decisions.
+An AI-powered chatbot that helps users choose the perfect gift based on their budget, occasion, and recipient.
 
-Technologies Used
------------------
-Python,
-LangChain,
-Groq API,
-Google Colab,
-Llama Prompt Guard
+✨ Features
+Collects user's budget and occasion.
+Suggests up to 4 suitable gifts.
+Supports gift customization.
+Calculates gift, customization, and delivery charges.
+Uses AI function calling for price calculation.
+Asks for customer approval before confirming an order.
+Maintains conversation history.
+🛠️ Technologies Used
+Python
+OpenAI Python SDK
+Groq API
+GPT-OSS-120B
+Google Colab
+🚀 How to Run
+Open the notebook in Google Colab.
+Install the required package:
+bash
+pip install openai
 
-Features
---------
-Understands user decisions and questions.
-Suggests possible future outcomes.
-Shows both positive and negative consequences.
-Provides up to 4 possible outcomes.
-Uses simple and understandable language.
-Includes Prompt Guard for prompt safety.
+Add your Groq API key to Google Colab Secrets with the name groq-demo.
+Run all the cells.
+Start chatting with the AI Gift Assistant.
+💡 Example
 
-Installation
-------------
-Install the required library:
-!pip install langchain_groq
+User: I have ₹1000 and need a birthday gift for my friend.
 
-API Setup
----------
-Create a Groq API key.
-Add the API key to Google Colab Secrets.
-Set the secret name as groq-demo.
-Run the notebook cells.
+Assistant: Suggests suitable gifts within the budget and helps confirm the order.
 
-Example
--------
-Question: Which is better, a business or a job?
+👨‍💻 Project Goal
 
-Response: FUTUREX explores different possibilities, such as financial independence, job stability, business growth, and financial risks.
+To make gift selection easier by using AI-based recommendations and automatic price calculation.
